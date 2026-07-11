@@ -1,6 +1,8 @@
 # icomp_r
 Calculates informational criteria (AIC, SBIC, ICOMP) Use AIC and SBIC and ICOMP (ICglm) With (In) R Software
 
+https://www.youtube.com/watch?v=c1VdbTmRUKs
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
